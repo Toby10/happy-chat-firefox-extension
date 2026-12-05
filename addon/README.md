@@ -4,7 +4,7 @@ Automatically follow new messages in Happy without interrupting manual history r
 
 ## Installation
 
-Requires Firefox 127 or later.
+Requires Firefox 142 or later.
 
 1. Open `about:debugging#/runtime/this-firefox`.
 2. Click **Load Temporary Add-on**.

@@ -13,9 +13,9 @@ A lightweight Firefox extension that automatically follows new messages in [Happ
 
 ## Installation
 
-Requires Firefox 127 or later.
+Requires Firefox 142 or later.
 
-1. [Download the repository as a ZIP](https://github.com/Toby10/happy-chat-firefox-extension/archive/refs/heads/main.zip) and extract it.
+1. [Download the repository as a ZIP](https://github.com/Toby10/happy-chat-firefox-extension/archive/refs/heads/dev.zip) and extract it.
 2. Open `about:debugging#/runtime/this-firefox` in Firefox.
 3. Click **Load Temporary Add-on**.
 4. Select `addon/manifest.json` from the extracted directory.
@@ -36,11 +36,11 @@ The extension uses plain JavaScript and does not require compilation. You can lo
 Install Python from [python.org](https://www.python.org/downloads/), then run:
 
 ```bash
-git clone https://github.com/Toby10/happy-chat-firefox-extension.git
+git clone --branch dev https://github.com/Toby10/happy-chat-firefox-extension.git
 cd happy-chat-firefox-extension
 python3 build.py
 ```
 
 On Windows, use `py -3.13 build.py` instead.
 
-The archive is created at `dist/happy-autoscroll-1.0.0.zip`.
+The archive is created at `dist/happy-autoscroll-1.0.1.zip`.
