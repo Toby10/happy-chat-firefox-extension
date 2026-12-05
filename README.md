@@ -44,13 +44,3 @@ python3 build.py
 On Windows, use `py -3.13 build.py` instead.
 
 The archive is created at `dist/happy-autoscroll-1.0.0.zip`.
-
-## Performance and privacy
-
-The extension uses MutationObserver and ResizeObserver to detect changes and requestAnimationFrame to batch scroll updates. It runs only on Happy's website, with scrolling active only on individual session pages. It does not collect, store, or transmit personal data and makes no network requests.
-
-## Compatibility
-
-The scrolling behavior depends on Happy's current web interface. Changes to its message list layout may require an extension update. The implementation was tested against a saved Happy page in Chromium; live Firefox compatibility has not been independently verified.
-
-If you encounter a problem, [open an issue](https://github.com/Toby10/happy-chat-firefox-extension/issues).
